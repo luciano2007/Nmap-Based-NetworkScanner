@@ -26,7 +26,7 @@ Edit the TARGET variable in the script to match your local subnet (e.g., "192.16
 Run the script:
 
 Bash
-sudo python3 scanner.py
+sudo python3 main.py
 ⚠️ Disclaimer
 This tool is intended for educational purposes and authorized security auditing only. Always obtain explicit permission before scanning any network that you do not own or manage. The author is not responsible for any misuse of this software.
 
