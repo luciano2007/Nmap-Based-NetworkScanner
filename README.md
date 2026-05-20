@@ -34,8 +34,3 @@ This tool is intended for educational purposes and authorized security auditing 
 Distributed under the MIT License.
 
 
-### Why this will look better:
-* **Headings (`#`, `##`):** These create the large, bold section titles.
-* **Lists (`*`):** These create the bullet points so the features don't run together.
-* **Code Blocks (
-http://googleusercontent.com/immersive_entry_chip/0
