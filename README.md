@@ -18,3 +18,24 @@ This script requires [Nmap](https://nmap.org/) to be installed on your system:
 * **Python Library:** Install the required wrapper:
   ```bash
   pip install python-nmap
+💻 Usage
+Ensure you have the necessary permissions (running with sudo or Administrator privileges is often required for deep scans).
+
+Edit the TARGET variable in the script to match your local subnet (e.g., "192.168.1.0/24").
+
+Run the script:
+
+Bash
+sudo python3 scanner.py
+⚠️ Disclaimer
+This tool is intended for educational purposes and authorized security auditing only. Always obtain explicit permission before scanning any network that you do not own or manage. The author is not responsible for any misuse of this software.
+
+⚖️ License
+Distributed under the MIT License.
+
+
+### Why this will look better:
+* **Headings (`#`, `##`):** These create the large, bold section titles.
+* **Lists (`*`):** These create the bullet points so the features don't run together.
+* **Code Blocks (
+http://googleusercontent.com/immersive_entry_chip/0
